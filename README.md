@@ -20,6 +20,7 @@ SC-STREAM-PROVER — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/sc-stream-prover)](https://api.reuse.software/info/github.com/anulum/sc-stream-prover)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17639/badge)](https://www.bestpractices.dev/projects/17639)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24988707.svg)](https://doi.org/10.5281/zenodo.24988707)
 
 SC Stream Prover is being built to compare stochastic arithmetic observations with explicitly scoped numerical models. This checkout contains repository validation tooling and documentation. Full foundation qualification is in progress. There is no installed arithmetic-analysis package, circuit runner, public arithmetic-analysis command or qualified numerical report.
 
@@ -47,7 +48,7 @@ The intended report retains the whole prior experiment and tested sweep, exact f
 
 ## Documentation and support
 
-Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff). No hosted service, package release, DOI, qualified source law, physical measurement or numerical advantage is claimed.
+Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff). No hosted service, package release, qualified source law, physical measurement or numerical advantage is claimed.
 
 ## Licence
 
