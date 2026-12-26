@@ -17,9 +17,11 @@ from dataclasses import dataclass
 from pathlib import Path
 
 MAX_BYTES = 2_097_152
+#: Path of the published documentation on its host, as site_url in mkdocs.yml gives it.
+SITE_PATH = "/sc-stream-prover/"
 SELECTED_INPUTS = {
-    "mkdocs.yml": "39bd31e8a894cc1bd21b9d259bcf6319bd07a4e979ef45002bec5b4b93197b3e",
-    "tools/documentation_hooks.py": "35c44863f3c096330a186fe992cc3ce6f7dc33c6fe9a0e9e521c0a910f9d9d10",
+    "mkdocs.yml": "c68345e57dfda001da323b0e0ba26acdbb57227dffae7e73eb56465bfd8295ba",
+    "tools/documentation_hooks.py": "2e63a5341ac4b10337be71d4c095213168a427d25887e2df3638c3aea7a0bf38",
     "CITATION.cff": "6fa6f7b1f1e29f777a57ea17bc5f0f6b93ba51311f1d796fd1b187f904f93d10",
     ".zenodo.json": "14aa3220da4692df689ba40f47d5d590da39311443d1deb6025052b61a296985",
 }
@@ -63,6 +65,8 @@ API_MODULES = frozenset(
         "workflow_rules",
         "workflow_yaml",
         "check_documentation",
+        "check_accessibility",
+        "command_runner",
         "documentation_html",
         "documentation_policy",
         "documentation_hooks",
