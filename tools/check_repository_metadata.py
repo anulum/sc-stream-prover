@@ -22,7 +22,7 @@ REPOSITORY_NAME = "SC-STREAM-PROVER"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/sc-stream-prover"
-LOCK_SHA256 = "037148c93282561263b39cdd71e8ed26851b53b0e880e4d666b47bbc12804863"
+LOCK_SHA256 = "1b074d0fb6a87e17f8e42811a06aadfd88747a5e455e7ec5ae06a0b77332b1bd"
 MAX_INPUT_BYTES = 1_048_576
 
 
