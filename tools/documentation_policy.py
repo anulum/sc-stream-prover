@@ -21,7 +21,7 @@ MAX_BYTES = 2_097_152
 SITE_PATH = "/sc-stream-prover/"
 SELECTED_INPUTS = {
     "mkdocs.yml": "c68345e57dfda001da323b0e0ba26acdbb57227dffae7e73eb56465bfd8295ba",
-    "tools/documentation_hooks.py": "2e63a5341ac4b10337be71d4c095213168a427d25887e2df3638c3aea7a0bf38",
+    "tools/documentation_hooks.py": "14e8c893e4fdce6317eeffc530ea09077374fce40fad431da06de68aaca2d840",
     "CITATION.cff": "6fa6f7b1f1e29f777a57ea17bc5f0f6b93ba51311f1d796fd1b187f904f93d10",
     ".zenodo.json": "14aa3220da4692df689ba40f47d5d590da39311443d1deb6025052b61a296985",
 }
@@ -185,7 +185,7 @@ def validate_documentation_configuration(root: Path) -> DocumentationReport:
 
     Parameters
     ----------
-    root : pathlib.Path
+    root : Path
         Caller-selected checkout; no builder or documented module is invoked.
 
     Returns
