@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # SC-STREAM-PROVER — local repository metadata validation
@@ -22,7 +22,7 @@ REPOSITORY_NAME = "SC-STREAM-PROVER"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/sc-stream-prover"
-LOCK_SHA256 = "adb12e0dfecb29bc3e6f7aabb5eecd4b94cd3f3e882e618b5099c65af5adfd67"
+LOCK_SHA256 = "73c645721009c447a8ff8afb1e742b623618e6792da545b55f6321bd3d2ad9f8"
 MAX_INPUT_BYTES = 1_048_576
 
 
